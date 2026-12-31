@@ -1,0 +1,35 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS G opens a separate practice run
+PASS Practice cannot advance out of order
+PASS Practice uses the live ward and seal rules
+PASS Practice explains invalid jumps
+PASS Practice trades health for ore
+PASS Practice ends at the shop
+PASS Closing practice restores the ongoing run including its ward
+PASS All four practice steps work by mouse
+PASS Retry affects practice only
+PASS Close button exits practice
+PASS Field guide links to practice
+PCM cues=15 samples=106560 peak=10030
+PASS 15 non-silent distinct mono effects with tapered endpoints
+PASS Mute suppresses cues on moves and retry
+PASS Speaker button unmutes
+PASS Invalid choice leaves ward intact and signals rejection
+PASS Ward produces shield feedback
+PASS Unguarded hit is distinct
+PASS Reduced motion from guide
+PASS Reduced motion preserves rules
+PASS Preferences survive retry
+PASS Arrow can preview without moving
+PASS Enter accepts one focused room
+PASS Second Enter is inert after a move
+PASS Focused skip is rejected
+PASS Escape cancels the focus
+PASS Mouse can take over keyboard preview
+PASS Numeric keypad remains available
+Seeds 1-64 / keyboard=64 / mouse=64 / step comparisons=1920
+PASS 64 keyboard and 64 mouse wins match per-action state
+PASS 64 runs x 16 replay positions use the right floor
+PASS Practice preserves terminal replay position
+EXPERIENCE_FAILURES=0

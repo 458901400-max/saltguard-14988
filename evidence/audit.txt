@@ -1,0 +1,9 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+Through seed 16 states=134106 attempted actions=804636
+Through seed 32 states=271323 attempted actions=1627938
+Through seed 48 states=406438 attempted actions=2438628
+Through seed 64 states=559021 attempted actions=3354126
+Outcomes { "run": 1086980, "lost": 291203, "sealed": 166183, "won": 323900, "rejected": 1485860 }
+PASS R2-R5 compared 3354126 actions in 559021 distinct live states across seeds 1-64
+AUDIT_FAILURES=0

@@ -1,0 +1,43 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS R1 seed 17 first column and resources
+PASS Help blocks moves and key repeat is ignored
+PASS Language button toggles
+PASS R2 1 then 3 stays on step 1
+PASS R3 ward on spring rejected at no cost
+PASS R3 first seal with mouse ward
+PASS R3 empty mana prevents arming
+PASS R2 21 cannot reach the last seal, no early lock
+PASS R2 unreachable seal cannot bypass adjacency
+PASS R4 unreachable seal locks only after turn four
+PASS R2 22 still has a path to the seal
+PASS R4 2222 seals the mine and freezes play
+PASS R4 22332 is lethal at the first gate
+PASS R4 death at gate one stays on floor one in replay
+PASS R4 1111111111 is lethal at gate two on floor two
+PASS R4 death at gate two stays on floor two in replay
+Seed 17 / turn | action | room | [HP, MP, ore, seals] | status
+01 | 1 | seal | [9, 2, 0, 1] | run
+02 | 1 | cell | [9, 5, 0, 1] | run
+03 | 2 | shop | [9, 5, 0, 1] | run
+04 | 2 | spring | [10, 5, 0, 1] | run
+05 | 1* | gate | [10, 3, 0, 0] | run
+PASS R4 surviving gate advances the live view on turn 5
+06 | 1 | seal | [9, 3, 0, 1] | run
+07 | 1 | cell | [9, 5, 0, 1] | run
+08 | 1* | fang | [9, 3, 1, 1] | run
+09 | 1 | cell | [9, 5, 1, 1] | run
+10 | 1* | gate | [9, 3, 1, 0] | run
+PASS R4 surviving gate advances the live view on turn 10
+11 | 3 | seal | [8, 3, 1, 1] | run
+12 | 3 | spring | [10, 3, 1, 1] | run
+13 | 3 | cell | [10, 5, 1, 1] | run
+14 | 2 | shop | [10, 5, 1, 1] | run
+15 | 1* | gate | [8, 3, 1, 0] | won
+PASS R5 original 15 key choices finish at 8 HP
+PASS Replay walks 16 snapshots without rewriting a result
+PASS Replay exit returns to the terminal screen
+PASS R6 reset all state
+PASS R5 independent mouse-only clear
+PASS R6 next seed by mouse
+PLAYTEST_FAILURES=0
