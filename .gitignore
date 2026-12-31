@@ -1,0 +1,6 @@
+**/.godot/
+*.uid
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
